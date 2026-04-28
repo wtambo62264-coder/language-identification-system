@@ -1,0 +1,39 @@
+# -*- coding: utf-8 -*-
+import pandas as pd
+import random
+
+english_samples = ["I am going to school today", "How are you doing?", "Good morning", "What time is the meeting?", "See you tomorrow", "Thank you for your help", "Can you send me the document?", "I love this song", "Let's grab coffee later", "Are you coming to the party?", "The weather is beautiful today", "I just finished my homework", "Do you want to watch a movie?", "That sounds amazing", "I miss you guys", "Happy birthday!", "This is incredible", "What's your plan for tonight?", "I'm exhausted from work", "Let me know when you're free", "That's hilarious", "I can't wait for the weekend", "Good luck with your exam", "Congratulations on your promotion", "How was your day?", "I'll be there in 5 minutes", "Do you know where the bathroom is?", "This food is delicious", "I'm so excited about this", "Can I help you with anything?", "Sorry I'm late", "That's not what I meant", "I completely agree with you", "What did you do yesterday?", "This is my favorite place", "I need a vacation", "Have you seen my keys?", "That's too expensive", "Let's make plans soon", "I really appreciate you", "This is getting boring", "What's new with you?", "I'm working on a big project", "That sounds fun", "I've been waiting for this", "Can you help me understand this?", "This is my best friend", "I'm feeling great today", "What time do you wake up?", "That was unexpected"]
+
+swahili_samples = ["Habari, unajambia?", "Nindakupenda sana", "Jambo rafiki", "Asante kwa msaada", "Karibu tuonane", "Habari gani?", "Pole pole", "Nakukamatia", "Hakuna matata", "Tafadhali nisaidie", "Nani huyu?", "Sisi ni watu waazuri", "Ninatoka Kenya", "Jamba, habari yako?", "Ndiyo, nakubaliana", "Haba na haba hujaza kibaba", "Mwanzo mzuri hujaza haraka", "Kufa kwa mtu ni kufa kwa dunia", "Upendo ni nguvu", "Wanawake wanaweza kila kitu", "Nakwenda shuleni", "Una simu yako?", "Tunataka kula chakula", "Natarajia kuona wewe", "Mwaliko mkubwa leo", "Karibu nyumbani", "Hujifanya mwenyewe", "Mshano wa jamaa", "Kitabu cha Mungu", "Shetani ana sura", "Endelea mbele", "Wasiliana nami baadaye", "Naomba msamaha", "Hii ni rahisi", "Umepoteza kitu gani?", "Nitakupigia simu", "Haba kadri hadithi", "Ushindi wangu", "Akilis tu huwezi", "Simu yangu ilianguka", "Unatoka wapi?", "Wapi chakula?", "Mimi ni mwanafunzi", "Sisi tunakupenda", "Kila mtu ana siri", "Ubora hufika haraka", "Jando la busara", "Mwalimu wetu", "Majibu yako maswali", "Shikilia matata"]
+
+french_samples = ["Bonjour, comment allez-vous?", "Je suis très heureux de vous rencontrer", "Merci beaucoup pour votre aide", "À bientôt, au revoir", "Quel est votre nom?", "Je viens de Paris", "C'est magnifique", "Pouvez-vous m'aider?", "Oui, je suis d'accord", "Non, ce n'est pas possible", "J'aime beaucoup la musique", "Quelle heure est-il?", "Enchanté de vous connaître", "Comment vas-tu?", "Je suis fatigué", "C'est incroyable", "Voulez-vous du café?", "Je ne comprends pas", "Pouvez-vous parler plus lentement?", "Bravo, c'est excellent", "Je suis occupé maintenant", "À plus tard", "C'est mon ami", "Où habites-tu?", "Je suis malade", "Cela ne me plaît pas", "C'est trop cher", "Pouvez-vous m'appeler?", "Je m'appelle Marie", "Très bien, merci", "Je vais bien", "Bonne nuit", "Bonne journée", "Je t'aime", "Nous sommes amis", "C'est difficile", "Je suis d'accord avec toi", "Qu'est-ce que c'est?", "C'est fantastique", "Je suis désolé", "Pardonnez-moi", "Que fais-tu?", "Je travaille", "Je suis étudiant", "C'est bon", "Viens avec moi", "Je ne sais pas", "Oublie ça", "C'est normal", "À demain"]
+
+portuguese_samples = ["Olá, como você está?", "Bom dia, tenha um ótimo dia", "Muito obrigado", "Até logo", "Qual é o seu nome?", "Sou do Brasil", "Isso é maravilhoso", "Você pode me ajudar?", "Sim, eu concordo", "Não, não é possível", "Eu realmente gosto de música", "Que horas são?", "Prazer em conhecê-lo", "Como você está?", "Estou cansado", "Isso é incrível", "Você quer café?", "Eu não entendo", "Você pode falar mais devagar?", "Parabéns, excelente", "Estou ocupado agora", "Até mais tarde", "Esse é meu amigo", "Onde você mora?", "Estou doente", "Eu não gosto", "É muito caro", "Você pode me ligar?", "Meu nome é João", "Muito bom, obrigado", "Eu estou bem", "Boa noite", "Bom dia", "Eu te amo", "Somos amigos", "Isso é difícil", "Eu concordo com você", "O que é isto?", "Isso é fantástico", "Desculpe", "Perdoe-me", "O que você faz?", "Eu trabalho", "Sou estudante", "É bom", "Venha comigo", "Eu não sei", "Esqueça", "É normal", "Até amanhã", "Você é incrível"]
+
+kikuyu_samples = ["Wĩ mwega, wĩ nĩ atĩa?", "Ndĩmwendete mũno", "Wĩ kwa kwa", "Wĩ ndagĩcookire", "Ĩyo nĩ cia mwega", "Nĩ mũndũ mwega", "Wĩ nĩ ũũru", "Ndũũkire gũtũũra", "Mwene ũmwe nĩ mwega", "Atĩ nĩ wĩ?", "Mwanake ũyũ nĩ mwega", "Nĩ ruo rwa thaamũ", "Mwanake ũcio nĩ muthaka", "Rĩa mwega rĩa kĩama", "Nĩ ũndũ mwega", "Ũcio nĩ mũtararangĩ", "Mũtwe ũrĩ mwega", "Nĩ mũkinyata mwega", "Ĩtũũkire thoguo", "Mwene nĩ ũmwega", "Gũcookire kũu kwa mwanyu", "Nĩ thaguo twĩ", "Wĩ mwene ũyũ nĩ mwega", "Nĩ ruo rwa kĩama", "Mwene wĩ nĩ ũcio", "Nĩ thiguo twĩ", "Wĩ nĩ mũkũyũ", "Ũcio nĩ mwanake", "Nĩ mwanĩki", "Mwanake ũyũ", "Tũũkire rĩu", "Ũcio nĩ mĩthemba", "Nĩ mwanĩki mwega", "Rĩa thiguo rĩa kĩama", "Mwena ũrĩ mwega", "Nĩ ũmwe ũrĩ mwega", "Thathambe cia rĩu", "Mwanĩki ũcio nĩ mwega", "Rĩa kũũkĩra", "Nĩ ũndũ ũũru", "Ĩyo nĩ cia ũrũa", "Mwanake ũyũ nĩ mwanĩki", "Rĩa kĩama kĩa kũũkĩra", "Nĩ thiguo twĩ rĩa mwega", "Ũcio nĩ mũndũ", "Wĩ nĩ ũũru mũno", "Mwanake ũcio nĩ mwanĩki", "Nĩ kĩndũ kĩa thiguo", "Rĩa mwanake rĩa kĩama"]
+
+sheng_samples = ["Habari njo? Niko sawa tu", "Manze wa sisi watajua!", "Dem yako ni nzuri sana", "Pesa iko chache leo", "Kwa ground tutalala", "Fala fala, tuende kwa club", "Mabrooo ndio style", "Jambaz ntana wote", "Nai nai ni fire kweli kweli", "Watu wengi wamekufa shida", "Mwalimu akaweza kumkuta guy", "Sisi tunaeza kutaka kitu gani?", "Pata pata biashara inafanya", "Huyu jamaa iko na pesa mingi", "Sokoni kuna discount", "Boda boda inakuja haraka", "Sijui kitu kachache", "Rafiki yake ni msee wa kweli", "Tunapiga kelele pale", "Dem ni fine kabisa", "Matatu yenyewe inacheza motisha", "Niaje rafiki wa mtu mwangu", "Cheza cheza tutajifanya", "Wapi ni kutoka kwangu", "Akikosa kazi tutamkuta job", "Maisha ni ngumu sana manze", "Kumbe mtu huyu iko na style", "Sitaki kusumbua rafiki", "Wazazi wangu wanapiga kelele", "Jina lako ni nzuri tu", "Kitu kama hiyo hakijawahi", "Huyu mtu iko na akili", "Paka paka tutajua", "Gazebo ni mahali pazuri", "Kula kula kutakufa", "Simu yangu imejaa message", "Kusoma kusoma kutabadilisha", "Nchi yetu iko na matatizo", "Jina lenyewe ni kubwa", "Tunapiga debe lelo", "Mwanaume yule iko na akili", "Nilikuwa naku huko", "Dem yako iko nzuri", "Pesa yenye kila mahali", "Sokoni hakuna kitu", "Mdogo wa mdogo iko sawa", "Sema sema tutajua", "Kumbe jamaa yule ni msee", "Tutakula ugali leo", "Niaje kaka wa jambaz"]
+
+data = []
+for sample in english_samples:
+    data.append({"Text": sample, "Language": "English"})
+for sample in swahili_samples:
+    data.append({"Text": sample, "Language": "Swahili"})
+for sample in french_samples:
+    data.append({"Text": sample, "Language": "French"})
+for sample in portuguese_samples:
+    data.append({"Text": sample, "Language": "Portuguese"})
+for sample in kikuyu_samples:
+    data.append({"Text": sample, "Language": "Kikuyu"})
+for sample in sheng_samples:
+    data.append({"Text": sample, "Language": "Sheng"})
+
+random.shuffle(data)
+df = pd.DataFrame(data)
+df.to_csv('language_dataset_phase1.csv', index=False, encoding='utf-8-sig')
+
+print("✅ Phase 1 Dataset created successfully!")
+print(f"📊 Total samples: {len(df)}")
+print(f"\nLanguage distribution:")
+print(df['Language'].value_counts())
+print("\n📁 File saved as: language_dataset_phase1.csv")

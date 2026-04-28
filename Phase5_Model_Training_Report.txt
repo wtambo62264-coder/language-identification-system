@@ -1,0 +1,65 @@
+============================================================
+LANGUAGE IDENTIFICATION SYSTEM
+Phase 5: Model Training Report
+============================================================
+
+1. TRAINING OVERVIEW
+------------------------------------------------------------
+Feature Type: TFIDF
+Total Samples: 297
+Training Samples: 237
+Testing Samples: 60
+Test Size: 20%
+Languages: 6
+
+2. MODELS TRAINED
+------------------------------------------------------------
+✓ Naive Bayes
+✓ SVM
+✓ Random Forest
+✓ Logistic Regression
+
+3. MODEL PERFORMANCE
+------------------------------------------------------------
+
+Naive Bayes:
+   Train Accuracy: 0.9958
+   Test Accuracy:  0.7333
+   Precision:      0.7458
+   Recall:         0.7333
+   F1-Score:       0.7347
+   Training Time:  0.00s
+
+SVM:
+   Train Accuracy: 0.9958
+   Test Accuracy:  0.7667
+   Precision:      0.7659
+   Recall:         0.7667
+   F1-Score:       0.7643
+   Training Time:  0.07s
+
+Random Forest:
+   Train Accuracy: 0.9958
+   Test Accuracy:  0.5167
+   Precision:      0.7421
+   Recall:         0.5167
+   F1-Score:       0.5042
+   Training Time:  0.37s
+
+Logistic Regression:
+   Train Accuracy: 0.9958
+   Test Accuracy:  0.7667
+   Precision:      0.7689
+   Recall:         0.7667
+   F1-Score:       0.7633
+   Training Time:  0.04s
+
+4. BEST MODEL
+------------------------------------------------------------
+Model: SVM
+Test Accuracy: 0.7667
+
+============================================================
+MODEL TRAINING STATUS: ✓ COMPLETE
+Models are ready for evaluation and deployment.
+============================================================

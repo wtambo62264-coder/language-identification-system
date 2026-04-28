@@ -1,0 +1,301 @@
+Text,Language,text_original,text_cleaned,tokens
+Cela ne me plaît pas,French,Cela ne me plaît pas,cela plaît,"['cela', 'plaît']"
+Sisi ni watu waazuri,Swahili,Sisi ni watu waazuri,sisi ni watu waazuri,"['sisi', 'ni', 'watu', 'waazuri']"
+Mwene wĩ nĩ ũcio,Kikuyu,Mwene wĩ nĩ ũcio,mwene wĩ nĩ ũcio,"['mwene', 'wĩ', 'nĩ', 'ũcio']"
+Kila mtu ana siri,Swahili,Kila mtu ana siri,kila mtu ana siri,"['kila', 'mtu', 'ana', 'siri']"
+Sema sema tutajua,Sheng,Sema sema tutajua,sema sema tutajua,"['sema', 'sema', 'tutajua']"
+I need a vacation,English,I need a vacation,need vacation,"['need', 'vacation']"
+Nĩ ruo rwa thaamũ,Kikuyu,Nĩ ruo rwa thaamũ,nĩ ruo rwa thaamũ,"['nĩ', 'ruo', 'rwa', 'thaamũ']"
+Sokoni kuna discount,Sheng,Sokoni kuna discount,sokoni kuna discount,"['sokoni', 'kuna', 'discount']"
+Meu nome é João,Portuguese,Meu nome é João,nome joão,"['nome', 'joão']"
+C'est bon,French,C'est bon,bon,['bon']
+Estou doente,Portuguese,Estou doente,doente,['doente']
+Wĩ kwa kwa,Kikuyu,Wĩ kwa kwa,wĩ kwa kwa,"['wĩ', 'kwa', 'kwa']"
+Tafadhali nisaidie,Swahili,Tafadhali nisaidie,tafadhali nisaidie,"['tafadhali', 'nisaidie']"
+À plus tard,French,À plus tard,plus tard,"['plus', 'tard']"
+Wĩ nĩ ũũru mũno,Kikuyu,Wĩ nĩ ũũru mũno,wĩ nĩ ũũru mũno,"['wĩ', 'nĩ', 'ũũru', 'mũno']"
+Mwena ũrĩ mwega,Kikuyu,Mwena ũrĩ mwega,mwena ũrĩ mwega,"['mwena', 'ũrĩ', 'mwega']"
+Prazer em conhecê-lo,Portuguese,Prazer em conhecê-lo,prazer conhecê-lo,"['prazer', 'conhecê-lo']"
+Je suis très heureux de vous rencontrer,French,Je suis très heureux de vous rencontrer,très heureux rencontrer,"['très', 'heureux', 'rencontrer']"
+Eu te amo,Portuguese,Eu te amo,amo,['amo']
+Tunapiga kelele pale,Sheng,Tunapiga kelele pale,tunapiga kelele pale,"['tunapiga', 'kelele', 'pale']"
+Mwalimu akaweza kumkuta guy,Sheng,Mwalimu akaweza kumkuta guy,mwalimu akaweza kumkuta guy,"['mwalimu', 'akaweza', 'kumkuta', 'guy']"
+Gazebo ni mahali pazuri,Sheng,Gazebo ni mahali pazuri,gazebo ni mahali pazuri,"['gazebo', 'ni', 'mahali', 'pazuri']"
+Ũcio nĩ mũtararangĩ,Kikuyu,Ũcio nĩ mũtararangĩ,ũcio nĩ mũtararangĩ,"['ũcio', 'nĩ', 'mũtararangĩ']"
+Mwanĩki ũcio nĩ mwega,Kikuyu,Mwanĩki ũcio nĩ mwega,mwanĩki ũcio nĩ mwega,"['mwanĩki', 'ũcio', 'nĩ', 'mwega']"
+É bom,Portuguese,É bom,bom,['bom']
+Wapi ni kutoka kwangu,Sheng,Wapi ni kutoka kwangu,wapi ni kutoka kwangu,"['wapi', 'ni', 'kutoka', 'kwangu']"
+Asante kwa msaada,Swahili,Asante kwa msaada,asante kwa msaada,"['asante', 'kwa', 'msaada']"
+Mwanake ũcio nĩ mwanĩki,Kikuyu,Mwanake ũcio nĩ mwanĩki,mwanake ũcio nĩ mwanĩki,"['mwanake', 'ũcio', 'nĩ', 'mwanĩki']"
+Je suis occupé maintenant,French,Je suis occupé maintenant,occupé maintenant,"['occupé', 'maintenant']"
+Shetani ana sura,Swahili,Shetani ana sura,shetani ana sura,"['shetani', 'ana', 'sura']"
+Nous sommes amis,French,Nous sommes amis,amis,['amis']
+Pesa iko chache leo,Sheng,Pesa iko chache leo,pesa iko chache leo,"['pesa', 'iko', 'chache', 'leo']"
+Mabrooo ndio style,Sheng,Mabrooo ndio style,mabrooo ndio style,"['mabrooo', 'ndio', 'style']"
+Kwa ground tutalala,Sheng,Kwa ground tutalala,kwa ground tutalala,"['kwa', 'ground', 'tutalala']"
+Dem ni fine kabisa,Sheng,Dem ni fine kabisa,dem ni fine kabisa,"['dem', 'ni', 'fine', 'kabisa']"
+Nĩ thiguo twĩ,Kikuyu,Nĩ thiguo twĩ,nĩ thiguo twĩ,"['nĩ', 'thiguo', 'twĩ']"
+Bom dia,Portuguese,Bom dia,bom dia,"['bom', 'dia']"
+Estou cansado,Portuguese,Estou cansado,cansado,['cansado']
+Good luck with your exam,English,Good luck with your exam,good luck exam,"['good', 'luck', 'exam']"
+Mwanake ũyũ nĩ mwega,Kikuyu,Mwanake ũyũ nĩ mwega,mwanake ũyũ nĩ mwega,"['mwanake', 'ũyũ', 'nĩ', 'mwega']"
+Sisi tunakupenda,Swahili,Sisi tunakupenda,sisi tunakupenda,"['sisi', 'tunakupenda']"
+Jambaz ntana wote,Sheng,Jambaz ntana wote,jambaz ntana wote,"['jambaz', 'ntana', 'wote']"
+Nĩ ũmwe ũrĩ mwega,Kikuyu,Nĩ ũmwe ũrĩ mwega,nĩ ũmwe ũrĩ mwega,"['nĩ', 'ũmwe', 'ũrĩ', 'mwega']"
+Onde você mora?,Portuguese,Onde você mora?,onde mora,"['onde', 'mora']"
+Você pode me ajudar?,Portuguese,Você pode me ajudar?,pode ajudar,"['pode', 'ajudar']"
+Sou estudante,Portuguese,Sou estudante,estudante,['estudante']
+Viens avec moi,French,Viens avec moi,viens,['viens']
+Voulez-vous du café?,French,Voulez-vous du café?,voulez-vous café,"['voulez-vous', 'café']"
+Nĩ mũndũ mwega,Kikuyu,Nĩ mũndũ mwega,nĩ mũndũ mwega,"['nĩ', 'mũndũ', 'mwega']"
+I'll be there in 5 minutes,English,I'll be there in 5 minutes,minutes,['minutes']
+Rĩa mwanake rĩa kĩama,Kikuyu,Rĩa mwanake rĩa kĩama,rĩa mwanake rĩa kĩama,"['rĩa', 'mwanake', 'rĩa', 'kĩama']"
+Boa noite,Portuguese,Boa noite,boa noite,"['boa', 'noite']"
+C'est trop cher,French,C'est trop cher,trop cher,"['trop', 'cher']"
+Naomba msamaha,Swahili,Naomba msamaha,naomba msamaha,"['naomba', 'msamaha']"
+Je ne comprends pas,French,Je ne comprends pas,comprends,['comprends']
+Bonne journée,French,Bonne journée,bonne journée,"['bonne', 'journée']"
+Nani huyu?,Swahili,Nani huyu?,nani huyu,"['nani', 'huyu']"
+Isso é difícil,Portuguese,Isso é difícil,difícil,['difícil']
+"Jamba, habari yako?",Swahili,"Jamba, habari yako?",jamba habari yako,"['jamba', 'habari', 'yako']"
+Ũcio nĩ mũndũ,Kikuyu,Ũcio nĩ mũndũ,ũcio nĩ mũndũ,"['ũcio', 'nĩ', 'mũndũ']"
+"Bravo, c'est excellent",French,"Bravo, c'est excellent",bravo excellent,"['bravo', 'excellent']"
+Até amanhã,Portuguese,Até amanhã,amanhã,['amanhã']
+Hujifanya mwenyewe,Swahili,Hujifanya mwenyewe,hujifanya mwenyewe,"['hujifanya', 'mwenyewe']"
+Do you want to watch a movie?,English,Do you want to watch a movie?,want watch movie,"['want', 'watch', 'movie']"
+Akilis tu huwezi,Swahili,Akilis tu huwezi,akilis tu huwezi,"['akilis', 'tu', 'huwezi']"
+Até mais tarde,Portuguese,Até mais tarde,tarde,['tarde']
+Pouvez-vous parler plus lentement?,French,Pouvez-vous parler plus lentement?,pouvez-vous parler plus lentement,"['pouvez-vous', 'parler', 'plus', 'lentement']"
+Ndũũkire gũtũũra,Kikuyu,Ndũũkire gũtũũra,ndũũkire gũtũũra,"['ndũũkire', 'gũtũũra']"
+Je suis malade,French,Je suis malade,malade,['malade']
+Let me know when you're free,English,Let me know when you're free,let know free,"['let', 'know', 'free']"
+What's your plan for tonight?,English,What's your plan for tonight?,plan tonight,"['plan', 'tonight']"
+Mũtwe ũrĩ mwega,Kikuyu,Mũtwe ũrĩ mwega,mũtwe ũrĩ mwega,"['mũtwe', 'ũrĩ', 'mwega']"
+This food is delicious,English,This food is delicious,food delicious,"['food', 'delicious']"
+Wanawake wanaweza kila kitu,Swahili,Wanawake wanaweza kila kitu,wanawake wanaweza kila kitu,"['wanawake', 'wanaweza', 'kila', 'kitu']"
+Você pode falar mais devagar?,Portuguese,Você pode falar mais devagar?,pode falar devagar,"['pode', 'falar', 'devagar']"
+Tunataka kula chakula,Swahili,Tunataka kula chakula,tunataka kula chakula,"['tunataka', 'kula', 'chakula']"
+"Não, não é possível",Portuguese,"Não, não é possível",possível,['possível']
+Wĩ mwene ũyũ nĩ mwega,Kikuyu,Wĩ mwene ũyũ nĩ mwega,wĩ mwene ũyũ nĩ mwega,"['wĩ', 'mwene', 'ũyũ', 'nĩ', 'mwega']"
+I just finished my homework,English,I just finished my homework,finished homework,"['finished', 'homework']"
+Je suis étudiant,French,Je suis étudiant,étudiant,['étudiant']
+É normal,Portuguese,É normal,normal,['normal']
+Jina lako ni nzuri tu,Sheng,Jina lako ni nzuri tu,jina lako ni nzuri tu,"['jina', 'lako', 'ni', 'nzuri', 'tu']"
+Sijui kitu kachache,Sheng,Sijui kitu kachache,sijui kitu kachache,"['sijui', 'kitu', 'kachache']"
+Isso é maravilhoso,Portuguese,Isso é maravilhoso,maravilhoso,['maravilhoso']
+C'est mon ami,French,C'est mon ami,ami,['ami']
+Dem yako ni nzuri sana,Sheng,Dem yako ni nzuri sana,dem yako ni nzuri sana,"['dem', 'yako', 'ni', 'nzuri', 'sana']"
+That's too expensive,English,That's too expensive,expensive,['expensive']
+Desculpe,Portuguese,Desculpe,desculpe,['desculpe']
+That's hilarious,English,That's hilarious,hilarious,['hilarious']
+Ĩyo nĩ cia mwega,Kikuyu,Ĩyo nĩ cia mwega,ĩyo nĩ cia mwega,"['ĩyo', 'nĩ', 'cia', 'mwega']"
+J'aime beaucoup la musique,French,J'aime beaucoup la musique,aime beaucoup musique,"['aime', 'beaucoup', 'musique']"
+This is incredible,English,This is incredible,incredible,['incredible']
+Kusoma kusoma kutabadilisha,Sheng,Kusoma kusoma kutabadilisha,kusoma kusoma kutabadilisha,"['kusoma', 'kusoma', 'kutabadilisha']"
+Eu não sei,Portuguese,Eu não sei,sei,['sei']
+"Wĩ mwega, wĩ nĩ atĩa?",Kikuyu,"Wĩ mwega, wĩ nĩ atĩa?",wĩ mwega wĩ nĩ atĩa,"['wĩ', 'mwega', 'wĩ', 'nĩ', 'atĩa']"
+Muito obrigado,Portuguese,Muito obrigado,obrigado,['obrigado']
+Merci beaucoup pour votre aide,French,Merci beaucoup pour votre aide,merci beaucoup aide,"['merci', 'beaucoup', 'aide']"
+How was your day?,English,How was your day?,day,['day']
+Mimi ni mwanafunzi,Swahili,Mimi ni mwanafunzi,mimi ni mwanafunzi,"['mimi', 'ni', 'mwanafunzi']"
+What time do you wake up?,English,What time do you wake up?,time wake,"['time', 'wake']"
+What did you do yesterday?,English,What did you do yesterday?,yesterday,['yesterday']
+Ĩtũũkire thoguo,Kikuyu,Ĩtũũkire thoguo,ĩtũũkire thoguo,"['ĩtũũkire', 'thoguo']"
+Jando la busara,Swahili,Jando la busara,jando la busara,"['jando', 'la', 'busara']"
+Estou ocupado agora,Portuguese,Estou ocupado agora,ocupado agora,"['ocupado', 'agora']"
+I love this song,English,I love this song,love song,"['love', 'song']"
+Pouvez-vous m'appeler?,French,Pouvez-vous m'appeler?,pouvez-vous appeler,"['pouvez-vous', 'appeler']"
+Wĩ nĩ ũũru,Kikuyu,Wĩ nĩ ũũru,wĩ nĩ ũũru,"['wĩ', 'nĩ', 'ũũru']"
+Rĩa thiguo rĩa kĩama,Kikuyu,Rĩa thiguo rĩa kĩama,rĩa thiguo rĩa kĩama,"['rĩa', 'thiguo', 'rĩa', 'kĩama']"
+That was unexpected,English,That was unexpected,unexpected,['unexpected']
+This is my favorite place,English,This is my favorite place,favorite place,"['favorite', 'place']"
+Sisi tunaeza kutaka kitu gani?,Sheng,Sisi tunaeza kutaka kitu gani?,sisi tunaeza kutaka kitu gani,"['sisi', 'tunaeza', 'kutaka', 'kitu', 'gani']"
+"Oui, je suis d'accord",French,"Oui, je suis d'accord",oui accord,"['oui', 'accord']"
+Endelea mbele,Swahili,Endelea mbele,endelea mbele,"['endelea', 'mbele']"
+Eu concordo com você,Portuguese,Eu concordo com você,concordo,['concordo']
+Mwene nĩ ũmwega,Kikuyu,Mwene nĩ ũmwega,mwene nĩ ũmwega,"['mwene', 'nĩ', 'ũmwega']"
+Upendo ni nguvu,Swahili,Upendo ni nguvu,upendo ni nguvu,"['upendo', 'ni', 'nguvu']"
+Até logo,Portuguese,Até logo,logo,['logo']
+What time is the meeting?,English,What time is the meeting?,time meeting,"['time', 'meeting']"
+Nĩ ũndũ mwega,Kikuyu,Nĩ ũndũ mwega,nĩ ũndũ mwega,"['nĩ', 'ũndũ', 'mwega']"
+Habari gani?,Swahili,Habari gani?,habari gani,"['habari', 'gani']"
+Je suis d'accord avec toi,French,Je suis d'accord avec toi,accord,['accord']
+Isso é incrível,Portuguese,Isso é incrível,incrível,['incrível']
+"Ndiyo, nakubaliana",Swahili,"Ndiyo, nakubaliana",ndiyo nakubaliana,"['ndiyo', 'nakubaliana']"
+Je viens de Paris,French,Je viens de Paris,viens paris,"['viens', 'paris']"
+Tunapiga debe lelo,Sheng,Tunapiga debe lelo,tunapiga debe lelo,"['tunapiga', 'debe', 'lelo']"
+Ndĩmwendete mũno,Kikuyu,Ndĩmwendete mũno,ndĩmwendete mũno,"['ndĩmwendete', 'mũno']"
+Mdogo wa mdogo iko sawa,Sheng,Mdogo wa mdogo iko sawa,mdogo wa mdogo iko sawa,"['mdogo', 'wa', 'mdogo', 'iko', 'sawa']"
+Nĩ mũkinyata mwega,Kikuyu,Nĩ mũkinyata mwega,nĩ mũkinyata mwega,"['nĩ', 'mũkinyata', 'mwega']"
+Nĩ thaguo twĩ,Kikuyu,Nĩ thaguo twĩ,nĩ thaguo twĩ,"['nĩ', 'thaguo', 'twĩ']"
+Kula kula kutakufa,Sheng,Kula kula kutakufa,kula kula kutakufa,"['kula', 'kula', 'kutakufa']"
+Que horas são?,Portuguese,Que horas são?,horas,['horas']
+I'm so excited about this,English,I'm so excited about this,excited,['excited']
+Mwalimu wetu,Swahili,Mwalimu wetu,mwalimu wetu,"['mwalimu', 'wetu']"
+Você é incrível,Portuguese,Você é incrível,incrível,['incrível']
+Mwanake ũyũ nĩ mwanĩki,Kikuyu,Mwanake ũyũ nĩ mwanĩki,mwanake ũyũ nĩ mwanĩki,"['mwanake', 'ũyũ', 'nĩ', 'mwanĩki']"
+"Olá, como você está?",Portuguese,"Olá, como você está?",olá,['olá']
+Watu wengi wamekufa shida,Sheng,Watu wengi wamekufa shida,watu wengi wamekufa shida,"['watu', 'wengi', 'wamekufa', 'shida']"
+Jambo rafiki,Swahili,Jambo rafiki,jambo rafiki,"['jambo', 'rafiki']"
+Eu não entendo,Portuguese,Eu não entendo,entendo,['entendo']
+Wasiliana nami baadaye,Swahili,Wasiliana nami baadaye,wasiliana nami baadaye,"['wasiliana', 'nami', 'baadaye']"
+Nitakupigia simu,Swahili,Nitakupigia simu,nitakupigia simu,"['nitakupigia', 'simu']"
+Qu'est-ce que c'est?,French,Qu'est-ce que c'est?,est-ce,['est-ce']
+Tũũkire rĩu,Kikuyu,Tũũkire rĩu,tũũkire rĩu,"['tũũkire', 'rĩu']"
+Nai nai ni fire kweli kweli,Sheng,Nai nai ni fire kweli kweli,nai nai ni fire kweli kweli,"['nai', 'nai', 'ni', 'fire', 'kweli', 'kweli']"
+Où habites-tu?,French,Où habites-tu?,où habites-tu,"['où', 'habites-tu']"
+Je suis fatigué,French,Je suis fatigué,fatigué,['fatigué']
+This is my best friend,English,This is my best friend,best friend,"['best', 'friend']"
+Nakwenda shuleni,Swahili,Nakwenda shuleni,nakwenda shuleni,"['nakwenda', 'shuleni']"
+Habari njo? Niko sawa tu,Sheng,Habari njo? Niko sawa tu,habari njo niko sawa tu,"['habari', 'njo', 'niko', 'sawa', 'tu']"
+Wĩ nĩ mũkũyũ,Kikuyu,Wĩ nĩ mũkũyũ,wĩ nĩ mũkũyũ,"['wĩ', 'nĩ', 'mũkũyũ']"
+Je travaille,French,Je travaille,travaille,['travaille']
+Simu yangu ilianguka,Swahili,Simu yangu ilianguka,simu yangu ilianguka,"['simu', 'yangu', 'ilianguka']"
+Can I help you with anything?,English,Can I help you with anything?,help anything,"['help', 'anything']"
+I can't wait for the weekend,English,I can't wait for the weekend,wait weekend,"['wait', 'weekend']"
+Je suis désolé,French,Je suis désolé,désolé,['désolé']
+Esqueça,Portuguese,Esqueça,esqueça,['esqueça']
+I really appreciate you,English,I really appreciate you,really appreciate,"['really', 'appreciate']"
+That sounds amazing,English,That sounds amazing,sounds amazing,"['sounds', 'amazing']"
+That's not what I meant,English,That's not what I meant,meant,['meant']
+I'm working on a big project,English,I'm working on a big project,working big project,"['working', 'big', 'project']"
+Can you send me the document?,English,Can you send me the document?,send document,"['send', 'document']"
+C'est magnifique,French,C'est magnifique,magnifique,['magnifique']
+Tutakula ugali leo,Sheng,Tutakula ugali leo,tutakula ugali leo,"['tutakula', 'ugali', 'leo']"
+Mshano wa jamaa,Swahili,Mshano wa jamaa,mshano wa jamaa,"['mshano', 'wa', 'jamaa']"
+Qual é o seu nome?,Portuguese,Qual é o seu nome?,nome,['nome']
+Huyu mtu iko na akili,Sheng,Huyu mtu iko na akili,huyu mtu iko na akili,"['huyu', 'mtu', 'iko', 'na', 'akili']"
+Let's grab coffee later,English,Let's grab coffee later,let grab coffee later,"['let', 'grab', 'coffee', 'later']"
+This is getting boring,English,This is getting boring,getting boring,"['getting', 'boring']"
+Enchanté de vous connaître,French,Enchanté de vous connaître,enchanté connaître,"['enchanté', 'connaître']"
+Mwanzo mzuri hujaza haraka,Swahili,Mwanzo mzuri hujaza haraka,mwanzo mzuri hujaza haraka,"['mwanzo', 'mzuri', 'hujaza', 'haraka']"
+O que é isto?,Portuguese,O que é isto?,,[]
+É muito caro,Portuguese,É muito caro,caro,['caro']
+Thank you for your help,English,Thank you for your help,thank help,"['thank', 'help']"
+Let's make plans soon,English,Let's make plans soon,let make plans soon,"['let', 'make', 'plans', 'soon']"
+C'est normal,French,C'est normal,normal,['normal']
+Kumbe mtu huyu iko na style,Sheng,Kumbe mtu huyu iko na style,kumbe mtu huyu iko na style,"['kumbe', 'mtu', 'huyu', 'iko', 'na', 'style']"
+Karibu tuonane,Swahili,Karibu tuonane,karibu tuonane,"['karibu', 'tuonane']"
+"Non, ce n'est pas possible",French,"Non, ce n'est pas possible",non possible,"['non', 'possible']"
+Ũcio nĩ mĩthemba,Kikuyu,Ũcio nĩ mĩthemba,ũcio nĩ mĩthemba,"['ũcio', 'nĩ', 'mĩthemba']"
+"À bientôt, au revoir",French,"À bientôt, au revoir",bientôt revoir,"['bientôt', 'revoir']"
+Unatoka wapi?,Swahili,Unatoka wapi?,unatoka wapi,"['unatoka', 'wapi']"
+Sou do Brasil,Portuguese,Sou do Brasil,brasil,['brasil']
+I am going to school today,English,I am going to school today,going school today,"['going', 'school', 'today']"
+Niaje kaka wa jambaz,Sheng,Niaje kaka wa jambaz,niaje kaka wa jambaz,"['niaje', 'kaka', 'wa', 'jambaz']"
+Je ne sais pas,French,Je ne sais pas,sais,['sais']
+Perdoe-me,Portuguese,Perdoe-me,perdoe-me,['perdoe-me']
+Nindakupenda sana,Swahili,Nindakupenda sana,nindakupenda sana,"['nindakupenda', 'sana']"
+Bonne nuit,French,Bonne nuit,bonne nuit,"['bonne', 'nuit']"
+Nĩ kĩndũ kĩa thiguo,Kikuyu,Nĩ kĩndũ kĩa thiguo,nĩ kĩndũ kĩa thiguo,"['nĩ', 'kĩndũ', 'kĩa', 'thiguo']"
+Rĩa kĩama kĩa kũũkĩra,Kikuyu,Rĩa kĩama kĩa kũũkĩra,rĩa kĩama kĩa kũũkĩra,"['rĩa', 'kĩama', 'kĩa', 'kũũkĩra']"
+Nĩ ũndũ ũũru,Kikuyu,Nĩ ũndũ ũũru,nĩ ũndũ ũũru,"['nĩ', 'ũndũ', 'ũũru']"
+Hakuna matata,Swahili,Hakuna matata,hakuna matata,"['hakuna', 'matata']"
+Paka paka tutajua,Sheng,Paka paka tutajua,paka paka tutajua,"['paka', 'paka', 'tutajua']"
+Ninatoka Kenya,Swahili,Ninatoka Kenya,ninatoka kenya,"['ninatoka', 'kenya']"
+Eu estou bem,Portuguese,Eu estou bem,bem,['bem']
+Ũcio nĩ mwanake,Kikuyu,Ũcio nĩ mwanake,ũcio nĩ mwanake,"['ũcio', 'nĩ', 'mwanake']"
+"Bom dia, tenha um ótimo dia",Portuguese,"Bom dia, tenha um ótimo dia",bom dia ótimo dia,"['bom', 'dia', 'ótimo', 'dia']"
+Venha comigo,Portuguese,Venha comigo,venha comigo,"['venha', 'comigo']"
+Sitaki kusumbua rafiki,Sheng,Sitaki kusumbua rafiki,sitaki kusumbua rafiki,"['sitaki', 'kusumbua', 'rafiki']"
+Wapi chakula?,Swahili,Wapi chakula?,wapi chakula,"['wapi', 'chakula']"
+C'est fantastique,French,C'est fantastique,fantastique,['fantastique']
+Thathambe cia rĩu,Kikuyu,Thathambe cia rĩu,thathambe cia rĩu,"['thathambe', 'cia', 'rĩu']"
+Nakukamatia,Swahili,Nakukamatia,nakukamatia,['nakukamatia']
+Karibu nyumbani,Swahili,Karibu nyumbani,karibu nyumbani,"['karibu', 'nyumbani']"
+Gũcookire kũu kwa mwanyu,Kikuyu,Gũcookire kũu kwa mwanyu,gũcookire kũu kwa mwanyu,"['gũcookire', 'kũu', 'kwa', 'mwanyu']"
+How are you doing?,English,How are you doing?,,[]
+I completely agree with you,English,I completely agree with you,completely agree,"['completely', 'agree']"
+Nĩ mwanĩki mwega,Kikuyu,Nĩ mwanĩki mwega,nĩ mwanĩki mwega,"['nĩ', 'mwanĩki', 'mwega']"
+Dem yako iko nzuri,Sheng,Dem yako iko nzuri,dem yako iko nzuri,"['dem', 'yako', 'iko', 'nzuri']"
+Hii ni rahisi,Swahili,Hii ni rahisi,hii ni rahisi,"['hii', 'ni', 'rahisi']"
+Can you help me understand this?,English,Can you help me understand this?,help understand,"['help', 'understand']"
+Wazazi wangu wanapiga kelele,Sheng,Wazazi wangu wanapiga kelele,wazazi wangu wanapiga kelele,"['wazazi', 'wangu', 'wanapiga', 'kelele']"
+Eu realmente gosto de música,Portuguese,Eu realmente gosto de música,realmente gosto música,"['realmente', 'gosto', 'música']"
+Nchi yetu iko na matatizo,Sheng,Nchi yetu iko na matatizo,nchi yetu iko na matatizo,"['nchi', 'yetu', 'iko', 'na', 'matatizo']"
+Você pode me ligar?,Portuguese,Você pode me ligar?,pode ligar,"['pode', 'ligar']"
+Somos amigos,Portuguese,Somos amigos,amigos,['amigos']
+O que você faz?,Portuguese,O que você faz?,faz,['faz']
+Boda boda inakuja haraka,Sheng,Boda boda inakuja haraka,boda boda inakuja haraka,"['boda', 'boda', 'inakuja', 'haraka']"
+What's new with you?,English,What's new with you?,new,['new']
+Haba kadri hadithi,Swahili,Haba kadri hadithi,haba kadri hadithi,"['haba', 'kadri', 'hadithi']"
+Quel est votre nom?,French,Quel est votre nom?,quel nom,"['quel', 'nom']"
+I'm exhausted from work,English,I'm exhausted from work,exhausted work,"['exhausted', 'work']"
+Oublie ça,French,Oublie ça,oublie ça,"['oublie', 'ça']"
+Kumbe jamaa yule ni msee,Sheng,Kumbe jamaa yule ni msee,kumbe jamaa yule ni msee,"['kumbe', 'jamaa', 'yule', 'ni', 'msee']"
+Mwanake ũcio nĩ muthaka,Kikuyu,Mwanake ũcio nĩ muthaka,mwanake ũcio nĩ muthaka,"['mwanake', 'ũcio', 'nĩ', 'muthaka']"
+Haba na haba hujaza kibaba,Swahili,Haba na haba hujaza kibaba,haba na haba hujaza kibaba,"['haba', 'na', 'haba', 'hujaza', 'kibaba']"
+Esse é meu amigo,Portuguese,Esse é meu amigo,amigo,['amigo']
+"Sim, eu concordo",Portuguese,"Sim, eu concordo",sim concordo,"['sim', 'concordo']"
+Je vais bien,French,Je vais bien,vais bien,"['vais', 'bien']"
+Simu yangu imejaa message,Sheng,Simu yangu imejaa message,simu yangu imejaa message,"['simu', 'yangu', 'imejaa', 'message']"
+"Muito bom, obrigado",Portuguese,"Muito bom, obrigado",bom obrigado,"['bom', 'obrigado']"
+Have you seen my keys?,English,Have you seen my keys?,seen keys,"['seen', 'keys']"
+Natarajia kuona wewe,Swahili,Natarajia kuona wewe,natarajia kuona wewe,"['natarajia', 'kuona', 'wewe']"
+Eu trabalho,Portuguese,Eu trabalho,trabalho,['trabalho']
+Pole pole,Swahili,Pole pole,pole pole,"['pole', 'pole']"
+Jina lenyewe ni kubwa,Sheng,Jina lenyewe ni kubwa,jina lenyewe ni kubwa,"['jina', 'lenyewe', 'ni', 'kubwa']"
+Majibu yako maswali,Swahili,Majibu yako maswali,majibu yako maswali,"['majibu', 'yako', 'maswali']"
+Nĩ ruo rwa kĩama,Kikuyu,Nĩ ruo rwa kĩama,nĩ ruo rwa kĩama,"['nĩ', 'ruo', 'rwa', 'kĩama']"
+I'm feeling great today,English,I'm feeling great today,feeling great today,"['feeling', 'great', 'today']"
+Rafiki yake ni msee wa kweli,Sheng,Rafiki yake ni msee wa kweli,rafiki yake ni msee wa kweli,"['rafiki', 'yake', 'ni', 'msee', 'wa', 'kweli']"
+Matatu yenyewe inacheza motisha,Sheng,Matatu yenyewe inacheza motisha,matatu yenyewe inacheza motisha,"['matatu', 'yenyewe', 'inacheza', 'motisha']"
+Do you know where the bathroom is?,English,Do you know where the bathroom is?,know bathroom,"['know', 'bathroom']"
+Pata pata biashara inafanya,Sheng,Pata pata biashara inafanya,pata pata biashara inafanya,"['pata', 'pata', 'biashara', 'inafanya']"
+Kufa kwa mtu ni kufa kwa dunia,Swahili,Kufa kwa mtu ni kufa kwa dunia,kufa kwa mtu ni kufa kwa dunia,"['kufa', 'kwa', 'mtu', 'ni', 'kufa', 'kwa', 'dunia']"
+"Parabéns, excelente",Portuguese,"Parabéns, excelente",parabéns excelente,"['parabéns', 'excelente']"
+Nĩ thiguo twĩ rĩa mwega,Kikuyu,Nĩ thiguo twĩ rĩa mwega,nĩ thiguo twĩ rĩa mwega,"['nĩ', 'thiguo', 'twĩ', 'rĩa', 'mwega']"
+Akikosa kazi tutamkuta job,Sheng,Akikosa kazi tutamkuta job,akikosa kazi tutamkuta job,"['akikosa', 'kazi', 'tutamkuta', 'job']"
+Atĩ nĩ wĩ?,Kikuyu,Atĩ nĩ wĩ?,atĩ nĩ wĩ,"['atĩ', 'nĩ', 'wĩ']"
+Que fais-tu?,French,Que fais-tu?,fais-tu,['fais-tu']
+C'est difficile,French,C'est difficile,difficile,['difficile']
+Cheza cheza tutajifanya,Sheng,Cheza cheza tutajifanya,cheza cheza tutajifanya,"['cheza', 'cheza', 'tutajifanya']"
+Nilikuwa naku huko,Sheng,Nilikuwa naku huko,nilikuwa naku huko,"['nilikuwa', 'naku', 'huko']"
+Kitabu cha Mungu,Swahili,Kitabu cha Mungu,kitabu cha mungu,"['kitabu', 'cha', 'mungu']"
+Mwene ũmwe nĩ mwega,Kikuyu,Mwene ũmwe nĩ mwega,mwene ũmwe nĩ mwega,"['mwene', 'ũmwe', 'nĩ', 'mwega']"
+C'est incroyable,French,C'est incroyable,incroyable,['incroyable']
+Eu não gosto,Portuguese,Eu não gosto,gosto,['gosto']
+Como você está?,Portuguese,Como você está?,,[]
+Je m'appelle Marie,French,Je m'appelle Marie,appelle marie,"['appelle', 'marie']"
+Are you coming to the party?,English,Are you coming to the party?,coming party,"['coming', 'party']"
+Pardonnez-moi,French,Pardonnez-moi,pardonnez-moi,['pardonnez-moi']
+See you tomorrow,English,See you tomorrow,see tomorrow,"['see', 'tomorrow']"
+Je t'aime,French,Je t'aime,aime,['aime']
+That sounds fun,English,That sounds fun,sounds fun,"['sounds', 'fun']"
+Good morning,English,Good morning,good morning,"['good', 'morning']"
+Ubora hufika haraka,Swahili,Ubora hufika haraka,ubora hufika haraka,"['ubora', 'hufika', 'haraka']"
+"Bonjour, comment allez-vous?",French,"Bonjour, comment allez-vous?",bonjour comment allez-vous,"['bonjour', 'comment', 'allez-vous']"
+Quelle heure est-il?,French,Quelle heure est-il?,quelle heure est-il,"['quelle', 'heure', 'est-il']"
+Una simu yako?,Swahili,Una simu yako?,una simu yako,"['una', 'simu', 'yako']"
+Isso é fantástico,Portuguese,Isso é fantástico,fantástico,['fantástico']
+Mwanake ũyũ,Kikuyu,Mwanake ũyũ,mwanake ũyũ,"['mwanake', 'ũyũ']"
+"Fala fala, tuende kwa club",Sheng,"Fala fala, tuende kwa club",fala fala tuende kwa club,"['fala', 'fala', 'tuende', 'kwa', 'club']"
+Umepoteza kitu gani?,Swahili,Umepoteza kitu gani?,umepoteza kitu gani,"['umepoteza', 'kitu', 'gani']"
+Pesa yenye kila mahali,Sheng,Pesa yenye kila mahali,pesa yenye kila mahali,"['pesa', 'yenye', 'kila', 'mahali']"
+À demain,French,À demain,demain,['demain']
+"Habari, unajambia?",Swahili,"Habari, unajambia?",habari unajambia,"['habari', 'unajambia']"
+Happy birthday!,English,Happy birthday!,happy birthday,"['happy', 'birthday']"
+Niaje rafiki wa mtu mwangu,Sheng,Niaje rafiki wa mtu mwangu,niaje rafiki wa mtu mwangu,"['niaje', 'rafiki', 'wa', 'mtu', 'mwangu']"
+I've been waiting for this,English,I've been waiting for this,waiting,['waiting']
+Rĩa kũũkĩra,Kikuyu,Rĩa kũũkĩra,rĩa kũũkĩra,"['rĩa', 'kũũkĩra']"
+Sokoni hakuna kitu,Sheng,Sokoni hakuna kitu,sokoni hakuna kitu,"['sokoni', 'hakuna', 'kitu']"
+Pouvez-vous m'aider?,French,Pouvez-vous m'aider?,pouvez-vous aider,"['pouvez-vous', 'aider']"
+Shikilia matata,Swahili,Shikilia matata,shikilia matata,"['shikilia', 'matata']"
+Manze wa sisi watajua!,Sheng,Manze wa sisi watajua!,manze wa sisi watajua,"['manze', 'wa', 'sisi', 'watajua']"
+Huyu jamaa iko na pesa mingi,Sheng,Huyu jamaa iko na pesa mingi,huyu jamaa iko na pesa mingi,"['huyu', 'jamaa', 'iko', 'na', 'pesa', 'mingi']"
+Comment vas-tu?,French,Comment vas-tu?,comment vas-tu,"['comment', 'vas-tu']"
+Rĩa mwega rĩa kĩama,Kikuyu,Rĩa mwega rĩa kĩama,rĩa mwega rĩa kĩama,"['rĩa', 'mwega', 'rĩa', 'kĩama']"
+Mwaliko mkubwa leo,Swahili,Mwaliko mkubwa leo,mwaliko mkubwa leo,"['mwaliko', 'mkubwa', 'leo']"
+Ushindi wangu,Swahili,Ushindi wangu,ushindi wangu,"['ushindi', 'wangu']"
+I miss you guys,English,I miss you guys,miss guys,"['miss', 'guys']"
+Kitu kama hiyo hakijawahi,Sheng,Kitu kama hiyo hakijawahi,kitu kama hiyo hakijawahi,"['kitu', 'kama', 'hiyo', 'hakijawahi']"
+Congratulations on your promotion,English,Congratulations on your promotion,congratulations promotion,"['congratulations', 'promotion']"
+Ĩyo nĩ cia ũrũa,Kikuyu,Ĩyo nĩ cia ũrũa,ĩyo nĩ cia ũrũa,"['ĩyo', 'nĩ', 'cia', 'ũrũa']"
+Você quer café?,Portuguese,Você quer café?,quer café,"['quer', 'café']"
+Nĩ mwanĩki,Kikuyu,Nĩ mwanĩki,nĩ mwanĩki,"['nĩ', 'mwanĩki']"
+"Très bien, merci",French,"Très bien, merci",très bien merci,"['très', 'bien', 'merci']"
+Wĩ ndagĩcookire,Kikuyu,Wĩ ndagĩcookire,wĩ ndagĩcookire,"['wĩ', 'ndagĩcookire']"
+Sorry I'm late,English,Sorry I'm late,sorry late,"['sorry', 'late']"
+The weather is beautiful today,English,The weather is beautiful today,weather beautiful today,"['weather', 'beautiful', 'today']"
+Maisha ni ngumu sana manze,Sheng,Maisha ni ngumu sana manze,maisha ni ngumu sana manze,"['maisha', 'ni', 'ngumu', 'sana', 'manze']"
+Mwanaume yule iko na akili,Sheng,Mwanaume yule iko na akili,mwanaume yule iko na akili,"['mwanaume', 'yule', 'iko', 'na', 'akili']"

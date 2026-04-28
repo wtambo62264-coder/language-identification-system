@@ -1,0 +1,87 @@
+============================================================
+LANGUAGE IDENTIFICATION SYSTEM
+Phase 3: Data Preprocessing Report
+============================================================
+
+1. PREPROCESSING OVERVIEW
+------------------------------------------------------------
+Total Samples Processed: 300
+Languages: English, French, Kikuyu, Portuguese, Sheng, Swahili
+Encoding: UTF-8
+Accents Preserved: YES
+
+2. PREPROCESSING STEPS APPLIED
+------------------------------------------------------------
+✓ Remove URLs and email addresses
+✓ Remove numbers
+✓ Remove punctuation (preserve accents)
+✓ Remove special characters (preserve accents)
+✓ Remove extra whitespace
+✓ Convert to lowercase
+✓ Tokenization
+✓ Remove stopwords (language-specific)
+
+3. TEXT STATISTICS
+------------------------------------------------------------
+Original Text Length - Min: 5, Max: 39, Avg: 18.52
+Cleaned Text Length  - Min: 0, Max: 33, Avg: 14.51
+Original Word Count  - Min: 1, Max: 7, Avg: 3.45
+Cleaned Word Count   - Min: 0, Max: 7, Avg: 2.52
+
+4. SAMPLE EXAMPLES
+------------------------------------------------------------
+
+Sample 1 (French):
+  Original: Cela ne me plaît pas
+  Cleaned:  cela plaît
+  Tokens:   ['cela', 'plaît']
+
+Sample 2 (Swahili):
+  Original: Sisi ni watu waazuri
+  Cleaned:  sisi ni watu waazuri
+  Tokens:   ['sisi', 'ni', 'watu', 'waazuri']
+
+Sample 3 (Kikuyu):
+  Original: Mwene wĩ nĩ ũcio
+  Cleaned:  mwene wĩ nĩ ũcio
+  Tokens:   ['mwene', 'wĩ', 'nĩ', 'ũcio']
+
+Sample 4 (Swahili):
+  Original: Kila mtu ana siri
+  Cleaned:  kila mtu ana siri
+  Tokens:   ['kila', 'mtu', 'ana', 'siri']
+
+Sample 5 (Sheng):
+  Original: Sema sema tutajua
+  Cleaned:  sema sema tutajua
+  Tokens:   ['sema', 'sema', 'tutajua']
+
+Sample 6 (English):
+  Original: I need a vacation
+  Cleaned:  need vacation
+  Tokens:   ['need', 'vacation']
+
+Sample 7 (Kikuyu):
+  Original: Nĩ ruo rwa thaamũ
+  Cleaned:  nĩ ruo rwa thaamũ
+  Tokens:   ['nĩ', 'ruo', 'rwa', 'thaamũ']
+
+Sample 8 (Sheng):
+  Original: Sokoni kuna discount
+  Cleaned:  sokoni kuna discount
+  Tokens:   ['sokoni', 'kuna', 'discount']
+
+Sample 9 (Portuguese):
+  Original: Meu nome é João
+  Cleaned:  nome joão
+  Tokens:   ['nome', 'joão']
+
+Sample 10 (French):
+  Original: C'est bon
+  Cleaned:  bon
+  Tokens:   ['bon']
+
+============================================================
+PREPROCESSING STATUS: ✓ COMPLETE
+Data is now ready for feature extraction.
+============================================================

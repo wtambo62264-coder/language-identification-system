@@ -1,0 +1,56 @@
+============================================================
+LANGUAGE IDENTIFICATION SYSTEM
+Phase 4: Feature Extraction Report
+============================================================
+
+1. FEATURE EXTRACTION OVERVIEW
+------------------------------------------------------------
+Total Samples: 297
+Languages: 6
+
+2. EXTRACTED FEATURES
+------------------------------------------------------------
+
+A. BAG OF WORDS (BoW)
+   Shape: (297, 100)
+   Vocabulary size: 100
+   Non-zero values: 348
+   Sparsity: 98.83%
+   Top features: accord, ana, beaucoup, bien, boda, bom, bonne, café, chakula, cheza
+
+B. TF-IDF
+   Shape: (297, 5000)
+   Vocabulary size: 5000
+   Non-zero values: 9094
+   Sparsity: 99.39%
+   Top features:  ag,  agr,  agre,  ai,  aid,  aide,  aj,  aju,  ajud,  ak
+
+C. BIGRAMS (2-grams)
+   Shape: (297, 50)
+   Vocabulary size: 50
+   Non-zero values: 99
+   Top bigrams: beaucoup musique, beautiful today, best friend, biashara inafanya, bien merci, bientôt revoir, big project, bom dia, dem yako, iko na
+
+D. TRIGRAMS (3-grams)
+   Shape: (297, 50)
+   Vocabulary size: 50
+   Non-zero values: 58
+   Top trigrams: aime beaucoup musique, akaweza kumkuta guy, akikosa kazi tutamkuta, akilis tu huwezi, asante kwa msaada, atĩ nĩ wĩ, boda boda inakuja, bom dia ótimo, bonjour comment allez, cheza cheza tutajifanya
+
+3. FILES GENERATED
+------------------------------------------------------------
+Extracted Features (in 'extracted_features' directory):
+  - bow_features.npz
+  - tfidf_features.npz
+  - bigram_features.npz
+  - trigram_features.npz
+  - bow_vectorizer.pkl
+  - tfidf_vectorizer.pkl
+  - bigram_vectorizer.pkl
+  - trigram_vectorizer.pkl
+  - labels.npy
+
+============================================================
+FEATURE EXTRACTION STATUS: ✓ COMPLETE
+Features are ready for model training.
+============================================================

@@ -1,0 +1,17 @@
+======================================================================
+PHASE 1: DATA COLLECTION - DATASET VALIDATION REPORT
+======================================================================
+
+Total samples: 300
+Total duplicates: 0
+Missing values (Text): 0
+Missing values (Language): 0
+Data Quality Score: 100/100
+
+Language Distribution:
+  Portuguese: 51 samples (17.0%)
+  French: 50 samples (16.7%)
+  Swahili: 50 samples (16.7%)
+  Sheng: 50 samples (16.7%)
+  English: 50 samples (16.7%)
+  Kikuyu: 49 samples (16.3%)

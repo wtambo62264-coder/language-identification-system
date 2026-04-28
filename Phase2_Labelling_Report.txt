@@ -1,0 +1,70 @@
+============================================================
+LANGUAGE IDENTIFICATION SYSTEM
+Phase 2: Data Labelling Report
+============================================================
+
+1. DATASET OVERVIEW
+------------------------------------------------------------
+Total Samples: 300
+Total Languages: 6
+Languages: English, French, Kikuyu, Portuguese, Sheng, Swahili
+
+2. VALIDATION RESULTS
+------------------------------------------------------------
+Missing Text: 0
+Missing Language: 0
+Duplicate Rows: 0
+
+3. LANGUAGE DISTRIBUTION
+------------------------------------------------------------
+English         | Count:  50 | Percentage: 16.67%
+French          | Count:  50 | Percentage: 16.67%
+Kikuyu          | Count:  49 | Percentage: 16.33%
+Portuguese      | Count:  51 | Percentage: 17.00%
+Sheng           | Count:  50 | Percentage: 16.67%
+Swahili         | Count:  50 | Percentage: 16.67%
+
+4. TEXT QUALITY METRICS
+------------------------------------------------------------
+Minimum Text Length: 5 characters
+Maximum Text Length: 39 characters
+Average Text Length: 18.52 characters
+Samples Too Short (<3 chars): 0
+
+5. SAMPLE EXAMPLES
+------------------------------------------------------------
+
+English:
+  1. "I need a vacation"
+  2. "Good luck with your exam"
+  3. "I'll be there in 5 minutes"
+
+French:
+  1. "Cela ne me plaît pas"
+  2. "C'est bon"
+  3. "À plus tard"
+
+Kikuyu:
+  1. "Mwene wĩ nĩ ũcio"
+  2. "Nĩ ruo rwa thaamũ"
+  3. "Wĩ kwa kwa"
+
+Portuguese:
+  1. "Meu nome é João"
+  2. "Estou doente"
+  3. "Prazer em conhecê-lo"
+
+Sheng:
+  1. "Sema sema tutajua"
+  2. "Sokoni kuna discount"
+  3. "Tunapiga kelele pale"
+
+Swahili:
+  1. "Sisi ni watu waazuri"
+  2. "Kila mtu ana siri"
+  3. "Tafadhali nisaidie"
+
+============================================================
+LABELLING STATUS: ✓ COMPLETE
+All samples have been labeled with their corresponding languages.
+============================================================
